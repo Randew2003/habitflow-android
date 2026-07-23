@@ -1,0 +1,28 @@
+# IntelliJ / Android Studio
+*.iml
+.idea/
+.kotlin/
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local machine config
+local.properties
+
+# Generated captures
+captures/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystore / signing
+*.jks
+*.keystore
+keystore.properties

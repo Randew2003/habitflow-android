@@ -1,0 +1,180 @@
+<resources>
+    <string name="app_name">Habbit</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Today</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_mood">Mood</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Today\'s Progress</string>
+    <string name="dashboard_greeting_morning">Good morning</string>
+    <string name="dashboard_greeting_afternoon">Good afternoon</string>
+    <string name="dashboard_greeting_evening">Good evening</string>
+    <string name="dashboard_subtitle">Small steps create lasting change.</string>
+    <string name="dashboard_completion_rate">Daily completion</string>
+    <string name="dashboard_habits_completed">Habits completed</string>
+    <string name="dashboard_mood_summary">Latest mood</string>
+    <string name="dashboard_completed_today">Completed today</string>
+    <string name="dashboard_no_completed">Your completed habits will appear here.</string>
+    <string name="dashboard_no_habits">Create your first habit and start building a healthier routine.</string>
+    <string name="dashboard_add_habit">Create a habit</string>
+    <string name="dashboard_center_progress">Today\'s\nprogress\n%1$d%%</string>
+    <string name="dashboard_habits_count">%1$d of %2$d habits</string>
+    <string name="dashboard_done_count">%1$d done</string>
+    <string name="dashboard_mood_recorded_at">Mood recorded at %1$s</string>
+    <string name="default_zero_percent" formatted="false">0%</string>
+
+    <!-- Habits -->
+    <string name="habits_title">My Habits</string>
+    <string name="habits_subtitle">Plan your routine and stay consistent.</string>
+    <string name="habits_count">%1$d active habits</string>
+    <string name="habits_add">Add Habit</string>
+    <string name="habits_edit">Edit Habit</string>
+    <string name="habits_delete">Delete Habit</string>
+    <string name="habits_complete">Complete</string>
+    <string name="habits_completed">Completed</string>
+    <string name="habits_streak">%1$d day streak</string>
+    <string name="habits_reminder_at">Reminder %1$s</string>
+    <string name="habits_no_habits">No habits yet</string>
+    <string name="habits_empty_description">Create a custom habit or choose a wellness suggestion to begin.</string>
+    <string name="habit_created">Habit created</string>
+    <string name="habit_updated">Habit updated</string>
+    <string name="habit_completed_message">Nice work! %1$s completed.</string>
+    <string name="habit_notifications_off">Enable notifications in Settings to receive the reminder.</string>
+    <string name="habit_reminder_scheduled_exact">%1$s • Reminder set for %2$s</string>
+    <string name="habit_reminder_scheduled_fallback">%1$s • Reminder set around %2$s</string>
+    <string name="habit_allow_exact">Allow exact</string>
+    <string name="habit_exact_enabled">Exact habit reminders are enabled.</string>
+    <string name="habit_exact_not_enabled">Android will deliver reminders around the selected time.</string>
+    <string name="habit_exact_settings_unavailable">Exact alarm settings are unavailable on this device.</string>
+    <string name="no_description">No description</string>
+    <string name="habit_details_message">%1$s\n\n🔥 %2$d day streak\n✓ %3$d total completions\n⏰ Reminder at %4$s</string>
+    <string name="habit_delete_title">Delete habit?</string>
+    <string name="habit_delete_message">Delete “%1$s”? Its completion history will also be removed.</string>
+
+    <!-- Mood -->
+    <string name="mood_title">Mood Journal</string>
+    <string name="mood_subtitle">Pause, reflect, and record how you feel.</string>
+    <string name="mood_how_are_you">How are you feeling?</string>
+    <string name="mood_prompt">Choose the emoji that best matches this moment.</string>
+    <string name="mood_add_note">What is on your mind? (optional)</string>
+    <string name="mood_save">Save Mood</string>
+    <string name="mood_update">Update Mood</string>
+    <string name="mood_history">Recent entries</string>
+    <string name="mood_no_entries">Your mood entries will appear here.</string>
+    <string name="mood_saved">Mood saved</string>
+    <string name="mood_updated">Mood updated</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Personalize reminders and appearance.</string>
+    <string name="settings_reminders_section">Reminders</string>
+    <string name="settings_notifications">App Notifications</string>
+    <string name="settings_notifications_description">Required for habit and hydration reminders</string>
+    <string name="settings_hydration_reminder">Hydration Reminder</string>
+    <string name="settings_hydration_description">Receive regular reminders to drink water</string>
+    <string name="settings_reminder_interval">Reminder Interval</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_theme">App Theme</string>
+    <string name="settings_theme_description">Light, dark, or follow your device</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_vibration_description">Vibrate when a reminder arrives</string>
+    <string name="settings_about_section">About</string>
+    <string name="settings_about">About Habbit</string>
+    <string name="settings_share">Share App</string>
+    <string name="settings_rate">Rate App</string>
+    <string name="settings_reminder_note">Habit reminders use the time selected inside each habit.</string>
+    <string name="settings_exact_reminders">Precise Habit Reminders</string>
+    <string name="settings_exact_reminders_description">Allow reminders to arrive at the selected clock time</string>
+    <string name="settings_exact_enabled">Exact</string>
+    <string name="settings_exact_flexible">Flexible</string>
+    <string name="settings_notifications_enabled">Notifications enabled</string>
+    <string name="settings_notifications_disabled">Notifications disabled</string>
+    <string name="settings_hydration_enabled">Hydration reminders enabled</string>
+    <string name="settings_hydration_disabled">Hydration reminders disabled</string>
+    <string name="settings_interval_dialog_title">Reminder interval</string>
+    <string name="settings_interval_updated">Reminder interval updated</string>
+    <string name="settings_theme_dialog_title">Choose theme</string>
+    <string name="settings_allow_reminders_title">Allow reminders</string>
+    <string name="settings_allow_reminders_message">Notification permission is required for habit and hydration reminders.</string>
+    <string name="settings_permission_required_title">Permission required</string>
+    <string name="settings_permission_required_message">Enable notifications from Android app settings to receive reminders.</string>
+    <string name="settings_open_android_settings">Open settings</string>
+    <string name="settings_about_message">Habbit v%1$s
+
+A personal wellness app for habits, mood tracking, hydration reminders, and daily progress.</string>
+    <string name="settings_share_subject">Check out Habbit</string>
+    <string name="settings_share_message">I’m using Habbit to build consistent wellness routines and track my mood.</string>
+    <string name="settings_share_chooser">Share Habbit via</string>
+    <string name="settings_rating_unavailable">Rating will be available after publishing</string>
+    <string name="interval_15_minutes">15 minutes</string>
+    <string name="interval_30_minutes">30 minutes</string>
+    <string name="interval_1_hour">1 hour</string>
+    <string name="interval_2_hours">2 hours</string>
+    <string name="interval_3_hours">3 hours</string>
+    <string name="interval_4_hours">4 hours</string>
+    <string name="interval_minutes">%1$d minutes</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System default</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="ok">OK</string>
+    <string name="enable">Enable</string>
+    <string name="continue_label">Continue</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Habit Form -->
+    <string name="habit_name">Habit name</string>
+    <string name="habit_description">Short description (optional)</string>
+    <string name="habit_icon">Choose an icon</string>
+    <string name="habit_color">Choose a colour</string>
+    <string name="habit_icon_helper">Swipe and tap to select</string>
+    <string name="habit_color_helper">Swipe and tap to select</string>
+    <string name="habit_selected_icon">Selected habit icon</string>
+    <string name="habit_selected_color">Selected habit colour</string>
+    <string name="habit_icon_option">Habit icon %1$s</string>
+    <string name="habit_color_option">Habit colour %1$s</string>
+    <string name="habit_reminder_time">Daily reminder time</string>
+    <string name="habit_reminder_helper">A reminder notification will be scheduled every day around this time.</string>
+    <string name="habit_create">Create Habit</string>
+    <string name="habit_update">Update Habit</string>
+    <string name="habit_name_required">Habit name is required</string>
+    <string name="habit_time_required">Please select a reminder time</string>
+    <string name="habit_time_invalid">Invalid time format</string>
+    <string name="habit_selection_title">Choose a habit</string>
+    <string name="habit_selection_subtitle">Start quickly with a suggestion or design your own routine.</string>
+    <string name="habit_selection_suggestions">Popular suggestions</string>
+    <string name="habit_selection_custom">Create custom habit</string>
+    <string name="habit_form_subtitle">Create a simple routine you can repeat every day.</string>
+    <string name="default_reminder_time">09:00</string>
+
+    <!-- Notifications -->
+    <string name="notification_hydration_title">Time to hydrate 💧</string>
+    <string name="notification_hydration_text">Take a short break and drink some water.</string>
+    <string name="notification_habit_title">Your habit is ready</string>
+    <string name="notification_habit_text">Don\'t forget to complete your habit</string>
+    <string name="notification_habit_message">%1$s %2$s — keep your streak going.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Build a better day</string>
+    <string name="onboarding_welcome_description">Create simple wellness habits and turn small daily actions into lasting routines.</string>
+    <string name="onboarding_progress_title">See your progress</string>
+    <string name="onboarding_progress_description">Stay motivated with completion insights, streaks, and a clear view of your daily wins.</string>
+    <string name="onboarding_reminders_title">Never miss a routine</string>
+    <string name="onboarding_reminders_description">Choose reminder times, record your mood, and keep your wellbeing on track.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="widget_title">Today\'s Progress</string>
+    <string name="widget_default_count">0/0</string>
+    <string name="widget_open_hint">Tap to open Habbit</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette -->
+    <color name="primary_blue">#5B5FEF</color>
+    <color name="primary_dark">#4649D8</color>
+    <color name="primary_container">#E8E9FF</color>
+    <color name="on_primary_container">#20235D</color>
+    <color name="secondary_color">#0F9F8F</color>
+    <color name="secondary_container">#D7F5F0</color>
+    <color name="on_secondary_container">#075E55</color>
+    <color name="accent_color">#F45B83</color>
+
+    <!-- Theme-aware semantic colors -->
+    <color name="primary_text">#171A2C</color>
+    <color name="secondary_text">#667085</color>
+    <color name="hint_text">#98A2B3</color>
+    <color name="background_light">#F7F8FC</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant">#F0F2F8</color>
+    <color name="divider_color">#E4E7EC</color>
+    <color name="outline_color">#D0D5DD</color>
+
+    <!-- Status colors -->
+    <color name="success_green">#17B26A</color>
+    <color name="success_container">#E7F8EF</color>
+    <color name="warning_orange">#F79009</color>
+    <color name="warning_container">#FFF4E5</color>
+    <color name="error_red">#F04438</color>
+    <color name="remaining_gray">#D0D5DD</color>
+    <color name="progress_track_on_primary">#55FFFFFF</color>
+
+    <!-- Habit colors -->
+    <color name="habit_blue">#3B82F6</color>
+    <color name="habit_green">#22C55E</color>
+    <color name="habit_orange">#F59E0B</color>
+    <color name="habit_red">#EF4444</color>
+    <color name="habit_purple">#8B5CF6</color>
+    <color name="habit_teal">#14B8A6</color>
+    <color name="habit_pink">#EC4899</color>
+    <color name="habit_indigo">#6366F1</color>
+
+    <!-- Onboarding aliases -->
+    <color name="primary_color">@color/primary_blue</color>
+    <color name="gray_600">@color/secondary_text</color>
+</resources>
